@@ -1,0 +1,6 @@
+INFO Server started
+INFO Connected to database
+WARNING Disk space low
+ERROR Failed to open config file
+INFO Retrying connection
+ERROR Request timed out
